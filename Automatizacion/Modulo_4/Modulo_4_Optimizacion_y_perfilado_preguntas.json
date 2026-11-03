@@ -1,0 +1,77 @@
+{
+  "q1": {
+    "enunciado": "¿Qué herramienta de la biblioteca estándar permite perfilar un programa Python y analizar el tiempo acumulado en sus funciones?",
+    "tipo": "unica",
+    "opciones": [
+      "time.sleep",
+      "cProfile junto con pstats",
+      "json.tool",
+      "unittest.mock"
+    ],
+    "correcta": "B",
+    "explicacion": "cProfile recoge estadísticas de llamadas y pstats permite ordenarlas e interpretarlas. timeit sirve para comparar operaciones pequeñas; no ofrece el mismo perfil del programa completo."
+  },
+  "q2": {
+    "enunciado": "Necesitas comprobar si un número aparece muchas veces en una colección grande, sin importar el orden. ¿Qué estructura suele ser más adecuada para acelerar las búsquedas?",
+    "tipo": "unica",
+    "opciones": [
+      "Una lista",
+      "Una tupla",
+      "Un set",
+      "Una cadena"
+    ],
+    "correcta": "C",
+    "explicacion": "Un set ofrece búsquedas promedio O(1), mientras que comprobar pertenencia en una lista suele recorrer elementos y cuesta O(n). La elección también depende de si necesitás mantener orden o duplicados."
+  },
+  "q3": {
+    "enunciado": "¿Qué describe principalmente la notación O(n) para un algoritmo?",
+    "tipo": "unica",
+    "opciones": [
+      "El número exacto de segundos que tarda en cualquier computadora",
+      "Cómo crece aproximadamente el trabajo al aumentar el tamaño de la entrada",
+      "La cantidad de memoria libre del equipo",
+      "El número de errores que puede producir"
+    ],
+    "correcta": "B",
+    "explicacion": "Big O describe el crecimiento relativo del costo frente al tamaño de la entrada; no es una medición de segundos exactos."
+  },
+  "q4": {
+    "enunciado": "Un script tarda demasiado y todavía no sabés qué función consume más tiempo. ¿Cuál es el primer paso más sensato?",
+    "tipo": "unica",
+    "opciones": [
+      "Reescribir todas las funciones con comprensiones de listas",
+      "Agregar concurrencia inmediatamente",
+      "Medir y perfilar una carga representativa para localizar el cuello de botella",
+      "Cambiar el lenguaje de programación sin analizar el script"
+    ],
+    "correcta": "C",
+    "explicacion": "Perfilar primero permite invertir esfuerzo en la parte que realmente limita el rendimiento y comprobar luego si el cambio ayudó."
+  },
+  "q5": {
+    "enunciado": "¿Para qué es especialmente útil timeit?",
+    "tipo": "unica",
+    "opciones": [
+      "Comparar el tiempo de pequeñas operaciones repetidas",
+      "Enviar solicitudes HTTP en paralelo",
+      "Guardar estadísticas en una base de datos",
+      "Encontrar errores de sintaxis"
+    ],
+    "correcta": "A",
+    "explicacion": "timeit repite una operación para estimar y comparar su duración; cProfile es más apropiado para inspeccionar dónde trabaja un programa completo."
+  },
+  "q6": {
+    "enunciado": "¿Qué afirmaciones son buenas prácticas al optimizar?",
+    "tipo": "multiple",
+    "opciones": [
+      "Medir con datos representativos antes y después del cambio",
+      "Preferir siempre el código más corto, aunque sea difícil de entender",
+      "Considerar legibilidad, memoria y tamaño real de los datos",
+      "Optimizar todos los componentes por igual aunque el perfilado no los identifique como costosos"
+    ],
+    "correctas": [
+      "A",
+      "C"
+    ],
+    "explicacion": "La optimización debe responder a mediciones y conservar un diseño que se pueda mantener. El código más corto no es necesariamente más rápido o claro."
+  }
+}

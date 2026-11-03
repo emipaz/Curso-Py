@@ -1,0 +1,78 @@
+{
+  "q1": {
+    "enunciado": "¿Qué nivel de logging suele corresponder a un evento normal, como el inicio o la finalización correcta de una tarea?",
+    "tipo": "unica",
+    "opciones": [
+      "DEBUG",
+      "INFO",
+      "ERROR",
+      "CRITICAL"
+    ],
+    "correcta": "B",
+    "explicacion": "INFO registra el progreso normal y resultados importantes. DEBUG aporta detalles más granulares; ERROR y CRITICAL indican fallos."
+  },
+  "q2": {
+    "enunciado": "¿Qué método del logger agrega la traza de excepción cuando se usa dentro de un bloque except?",
+    "tipo": "unica",
+    "opciones": [
+      "logger.info",
+      "logger.debug",
+      "logger.exception",
+      "logger.addHandler"
+    ],
+    "correcta": "C",
+    "explicacion": "logger.exception registra un mensaje en nivel ERROR e incluye información de la excepción activa y su traceback."
+  },
+  "q3": {
+    "enunciado": "¿Cuál es un riesgo de registrar contraseñas o tokens en los logs?",
+    "tipo": "unica",
+    "opciones": [
+      "Podrían quedar expuestos en archivos o sistemas de monitoreo",
+      "Python cambiará automáticamente la contraseña",
+      "El logger dejará de aceptar mensajes INFO",
+      "La aplicación se convertirá en una tarea asíncrona"
+    ],
+    "correcta": "A",
+    "explicacion": "Los logs suelen persistir y ser accesibles a otras herramientas o personas. No deben contener credenciales ni datos sensibles innecesarios."
+  },
+  "q4": {
+    "enunciado": "¿Qué característica hace que una alerta de error sea más útil para quien debe atenderla?",
+    "tipo": "unica",
+    "opciones": [
+      "Describe una condición accionable e incluye contexto suficiente sin exponer datos sensibles",
+      "Se envía por cada línea del log sin límites",
+      "Incluye todos los secretos de configuración",
+      "No identifica qué tarea falló"
+    ],
+    "correcta": "A",
+    "explicacion": "Una alerta accionable explica qué falló y aporta contexto de diagnóstico, protegiendo a la vez secretos y datos privados."
+  },
+  "q5": {
+    "enunciado": "¿Qué significa que una tarea de automatización sea idempotente?",
+    "tipo": "unica",
+    "opciones": [
+      "Al repetirla, no produce efectos duplicados no deseados",
+      "Solo puede ejecutarse una vez",
+      "Nunca necesita registros",
+      "Siempre se ejecuta en varios procesos"
+    ],
+    "correcta": "A",
+    "explicacion": "La idempotencia permite reintentar una operación sin duplicar indebidamente sus efectos, lo que mejora la recuperación ante fallos."
+  },
+  "q6": {
+    "enunciado": "¿Qué prácticas ayudan a mantener una automatización confiable?",
+    "tipo": "multiple",
+    "opciones": [
+      "Rotar y proteger los archivos de log",
+      "Guardar tokens en el código para facilitar el diagnóstico",
+      "Registrar duración, volumen y errores",
+      "Documentar recuperación y responsable de las alertas"
+    ],
+    "correctas": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explicacion": "La observabilidad y los procedimientos de recuperación son esenciales. Las credenciales deben guardarse de forma segura, nunca en el código o los registros."
+  }
+}

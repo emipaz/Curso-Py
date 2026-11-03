@@ -1,0 +1,78 @@
+{
+  "q1": {
+    "enunciado": "¿Qué nivel de pruebas comprueba una función de manera aislada?",
+    "tipo": "unica",
+    "opciones": [
+      "Prueba de extremo a extremo",
+      "Prueba unitaria",
+      "Prueba de carga",
+      "Prueba manual de aceptación"
+    ],
+    "correcta": "B",
+    "explicacion": "Una prueba unitaria se centra en una unidad pequeña del código, como una función, con entradas controladas."
+  },
+  "q2": {
+    "enunciado": "¿Cuál es el orden del ciclo habitual de TDD?",
+    "tipo": "unica",
+    "opciones": [
+      "Refactor, desplegar, documentar",
+      "Verde, rojo, publicar",
+      "Rojo, verde, refactor",
+      "Integrar, diseñar, borrar"
+    ],
+    "correcta": "C",
+    "explicacion": "Primero se escribe una prueba que falla (rojo), después se implementa lo mínimo para pasarla (verde) y finalmente se refactoriza."
+  },
+  "q3": {
+    "enunciado": "¿Para qué se usa un mock al probar una función que depende de una API externa?",
+    "tipo": "unica",
+    "opciones": [
+      "Para simular la dependencia y controlar su respuesta sin hacer una llamada real",
+      "Para acelerar la conexión a Internet",
+      "Para reemplazar las pruebas unitarias con pruebas manuales",
+      "Para guardar la contraseña de la API en el test"
+    ],
+    "correcta": "A",
+    "explicacion": "Un mock reemplaza temporalmente la dependencia para probar la lógica de forma aislada y repetible, sin efectos externos."
+  },
+  "q4": {
+    "enunciado": "Una función escribe el resultado en un archivo temporal y la prueba comprueba el contenido generado. ¿Qué tipo de prueba describe mejor este caso?",
+    "tipo": "unica",
+    "opciones": [
+      "Prueba de integración",
+      "Prueba unitaria sin dependencias",
+      "Análisis estático",
+      "Prueba de interfaz gráfica"
+    ],
+    "correcta": "A",
+    "explicacion": "La prueba verifica la colaboración entre la lógica y el sistema de archivos. Un directorio temporal permite aislarla de archivos reales del proyecto."
+  },
+  "q5": {
+    "enunciado": "¿Qué propiedad debería tener una buena prueba automatizada?",
+    "tipo": "unica",
+    "opciones": [
+      "Depender de una API pública activa para cada ejecución",
+      "Ser repetible y usar datos controlados",
+      "Aprobar aunque la salida sea incorrecta",
+      "Modificar archivos del usuario sin restaurarlos"
+    ],
+    "correcta": "B",
+    "explicacion": "Las pruebas repetibles con datos controlados son confiables y fáciles de diagnosticar. Los servicios externos pueden simularse o aislarse."
+  },
+  "q6": {
+    "enunciado": "¿Qué afirmaciones describen correctamente los niveles de prueba?",
+    "tipo": "multiple",
+    "opciones": [
+      "Las pruebas unitarias suelen ser rápidas y prueban unidades aisladas",
+      "Las pruebas de integración verifican la colaboración entre componentes",
+      "Las pruebas de extremo a extremo normalmente cubren un flujo completo y pueden depender de más componentes",
+      "Las pruebas de extremo a extremo siempre son más rápidas que las unitarias"
+    ],
+    "correctas": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explicacion": "Cada nivel tiene un alcance distinto. Las pruebas de extremo a extremo suelen ser más costosas y lentas porque recorren más componentes."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "q1": {
+    "enunciado": "Una tarea pasa gran parte del tiempo esperando respuestas de red. ¿Qué estrategia de concurrencia suele ser apropiada para un trabajo I/O-bound?",
+    "tipo": "unica",
+    "opciones": [
+      "Usar hilos para permitir que otras tareas avancen mientras una espera",
+      "Duplicar cada solicitud sin límite",
+      "Usar una lista enlazada en lugar de una lista normal",
+      "Evitar todo tipo de medición"
+    ],
+    "correcta": "A",
+    "explicacion": "Los hilos suelen ayudar con esperas de I/O, pero hay que respetar los límites del servicio y verificar el beneficio mediante mediciones."
+  },
+  "q2": {
+    "enunciado": "¿Qué enfoque suele ser más adecuado para cálculos intensivos de CPU en CPython, si el análisis confirma que paralelizarlos conviene?",
+    "tipo": "unica",
+    "opciones": [
+      "ProcessPoolExecutor",
+      "Aumentar indefinidamente la cantidad de hilos",
+      "schedule.every().second",
+      "Robots.txt"
+    ],
+    "correcta": "A",
+    "explicacion": "Varios procesos pueden ejecutar trabajo de CPU en núcleos distintos. Hay que tener en cuenta el costo de crear procesos y transferir datos."
+  },
+  "q3": {
+    "enunciado": "Antes de distribuir una automatización en la nube, ¿qué conviene comprobar primero?",
+    "tipo": "unica",
+    "opciones": [
+      "Si hay una necesidad medida y si el costo operativo está justificado",
+      "Si es posible codificar las credenciales dentro del spider",
+      "Si se puede omitir el monitoreo",
+      "Si se pueden desactivar todas las medidas de seguridad"
+    ],
+    "correcta": "A",
+    "explicacion": "Escalar agrega costos, configuración y responsabilidades operativas. Primero se debe confirmar la necesidad y planificar seguridad, monitoreo y recuperación."
+  },
+  "q4": {
+    "enunciado": "¿Qué función cumple AutoThrottle en un proyecto Scrapy?",
+    "tipo": "unica",
+    "opciones": [
+      "Ajustar automáticamente la demora entre solicitudes según las respuestas del servidor",
+      "Traducir selectores CSS al idioma del usuario",
+      "Crear usuarios para iniciar sesión",
+      "Garantizar que un sitio permita cualquier tipo de scraping"
+    ],
+    "correcta": "A",
+    "explicacion": "AutoThrottle adapta el ritmo de descarga a la latencia observada; no reemplaza la revisión de las reglas del sitio ni garantiza permiso de acceso."
+  },
+  "q5": {
+    "enunciado": "Un crawler pequeño se ejecuta semanalmente y termina dentro de la ventana prevista. ¿Qué decisión es más razonable?",
+    "tipo": "unica",
+    "opciones": [
+      "Distribuirlo inmediatamente en varios servidores",
+      "Mantener una solución sencilla y escalar solo si las mediciones muestran una necesidad",
+      "Enviar tantas solicitudes simultáneas como sea posible",
+      "Agregar Redis aunque no se necesite coordinar tareas"
+    ],
+    "correcta": "B",
+    "explicacion": "La solución más simple que satisface la carga es más fácil de operar. Añadir infraestructura sin una necesidad medida aumenta el costo y la complejidad."
+  },
+  "q6": {
+    "enunciado": "¿Qué prácticas son importantes al escalar un crawler?",
+    "tipo": "multiple",
+    "opciones": [
+      "Respetar robots.txt y las condiciones del sitio",
+      "Aumentar la concurrencia sin verificar los límites del servidor",
+      "Planificar cómo evitar procesar el mismo elemento dos veces en un sistema distribuido",
+      "Considerar almacenamiento compartido, fallos y reintentos"
+    ],
+    "correctas": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explicacion": "El escalado responsable requiere límites y cumplimiento, además de coordinar los trabajos y diseñar el almacenamiento y la recuperación ante fallos."
+  }
+}

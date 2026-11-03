@@ -1,0 +1,9 @@
+2026-11-02 20:58:21 | INFO | Consultando resultados de Football-data.org.
+2026-11-02 20:58:24 | DEBUG | La API devolvio 5 partidos para mostrar.
+2026-11-02 20:58:24 | INFO | Resultado: US Sassuolo Calcio 2 - 4 ACF Fiorentina
+2026-11-02 20:58:24 | INFO | Resultado: Atalanta BC 0 - 3 Parma Calcio 1913
+2026-11-02 20:58:24 | INFO | Resultado: FC Lorient 0 - 2 Stade Brestois 29
+2026-11-02 20:58:24 | INFO | Resultado: Newcastle United FC 0 - 1 Everton FC
+2026-11-02 20:58:24 | INFO | Resultado: RC Deportivo La Coruña 2 - 1 CA Osasuna
+2026-11-02 20:58:24 | INFO | Se guardaron 5 partidos en sports_data.xlsx.
+2026-11-02 20:58:24 | INFO | Se solicito una notificacion de escritorio.

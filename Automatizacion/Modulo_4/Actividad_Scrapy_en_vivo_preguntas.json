@@ -1,0 +1,74 @@
+{
+  "q1": {
+    "enunciado": "En la actividad de Quotes to Scrape, ¿qué selector identifica cada tarjeta que contiene una cita?",
+    "tipo": "unica",
+    "opciones": [
+      "span.text",
+      "div.quote",
+      "small.author",
+      "li.next"
+    ],
+    "correcta": "B",
+    "explicacion": "Cada bloque de cita está representado por un elemento div con la clase quote."
+  },
+  "q2": {
+    "enunciado": "¿Qué selector CSS obtiene el texto de la cita, no el elemento completo?",
+    "tipo": "unica",
+    "opciones": [
+      "span.text::text",
+      "span.text::attr(href)",
+      "div.quote::text",
+      "small.author::text"
+    ],
+    "correcta": "A",
+    "explicacion": "El pseudoelemento ::text selecciona el contenido textual del span con clase text."
+  },
+  "q3": {
+    "enunciado": "¿Qué hace yield dentro del método parse de una araña Scrapy?",
+    "tipo": "unica",
+    "opciones": [
+      "Entrega elementos extraídos o solicitudes al motor de Scrapy",
+      "Descarga directamente todos los archivos del sitio",
+      "Convierte automáticamente los selectores CSS en español",
+      "Detiene la paginación después de una página"
+    ],
+    "correcta": "A",
+    "explicacion": "La araña produce resultados y nuevas solicitudes mediante yield; el motor de Scrapy administra su procesamiento."
+  },
+  "q4": {
+    "enunciado": "¿Cómo se obtiene el enlace de la página siguiente en la actividad?",
+    "tipo": "unica",
+    "opciones": [
+      "response.css(\"li.next a::attr(href)\").get()",
+      "response.css(\"li.next::text\").get()",
+      "response.follow(\"small.author\")",
+      "response.css(\"div.quote::attr(author)\").get()"
+    ],
+    "correcta": "A",
+    "explicacion": "El selector encuentra el enlace dentro del elemento li.next y extrae su atributo href."
+  },
+  "q5": {
+    "enunciado": "¿Por qué se usa response.follow(siguiente, callback=self.parse)?",
+    "tipo": "unica",
+    "opciones": [
+      "Para seguir el enlace, resolver una URL relativa y procesar la respuesta con parse",
+      "Para escribir el resultado en un archivo JSON",
+      "Para modificar el HTML de la página",
+      "Para iniciar un servidor web local"
+    ],
+    "correcta": "A",
+    "explicacion": "response.follow crea una solicitud a partir del enlace (que puede ser relativo) y asigna parse como callback."
+  },
+  "q6": {
+    "enunciado": "¿Qué efecto tiene el modificador -O en el comando scrapy crawl citas -O resultados_citas.json?",
+    "tipo": "unica",
+    "opciones": [
+      "Crea o sobrescribe el archivo de salida",
+      "Agrega siempre los datos al final del archivo anterior",
+      "Desactiva la paginación",
+      "Hace que Scrapy ignore robots.txt"
+    ],
+    "correcta": "A",
+    "explicacion": "-O (mayúscula) sobrescribe el feed existente. -o (minúscula) agrega resultados al archivo, lo que puede duplicar datos al repetir el rastreo."
+  }
+}
