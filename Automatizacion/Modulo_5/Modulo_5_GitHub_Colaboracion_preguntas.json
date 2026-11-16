@@ -1,0 +1,130 @@
+{
+  "q1": {
+    "enunciado": "¿Cuál es la relación entre Git y GitHub?",
+    "tipo": "unica",
+    "opciones": [
+      "GitHub es el nombre nuevo del comando `git`.",
+      "Git es un sistema de control de versiones; GitHub aloja repositorios Git y añade herramientas de colaboración.",
+      "Git requiere GitHub para crear commits.",
+      "GitHub solo sirve para ejecutar programas Python."
+    ],
+    "correcta": "B",
+    "explicacion": "Git funciona localmente y con distintos servidores. GitHub ofrece alojamiento y funciones web como PRs, revisiones e incidencias."
+  },
+  "q2": {
+    "enunciado": "¿Qué hace `git fetch origin`?",
+    "tipo": "unica",
+    "opciones": [
+      "Descarga novedades y actualiza las referencias remotas sin integrar automáticamente en la rama actual.",
+      "Borra todas las ramas locales.",
+      "Crea un pull request en GitHub.",
+      "Combina siempre los commits remotos con la rama actual."
+    ],
+    "correcta": "A",
+    "explicacion": "`fetch` actualiza la información remota local. El usuario puede inspeccionar antes de integrar."
+  },
+  "q3": {
+    "enunciado": "¿Qué suele hacer `git pull`?",
+    "tipo": "unica",
+    "opciones": [
+      "Subir commits locales al remoto.",
+      "Descargar cambios y luego integrarlos, según la configuración de merge o rebase.",
+      "Crear un repositorio bare.",
+      "Eliminar los cambios locales no confirmados."
+    ],
+    "correcta": "B",
+    "explicacion": "`pull` combina una descarga con una operación de integración; `fetch` permite separar esos pasos."
+  },
+  "q4": {
+    "enunciado": "¿Qué hace `git push -u origin feature/resumen` la primera vez?",
+    "tipo": "unica",
+    "opciones": [
+      "Publica la rama y configura su rama remota de seguimiento.",
+      "Fusiona `feature/resumen` en `main` automáticamente.",
+      "Descarga la rama `main`.",
+      "Crea un issue en GitHub."
+    ],
+    "correcta": "A",
+    "explicacion": "`push` publica la rama; `-u` establece su relación de seguimiento para futuros push y pull."
+  },
+  "q5": {
+    "enunciado": "¿Qué representa un pull request en GitHub?",
+    "tipo": "unica",
+    "opciones": [
+      "Un comando local equivalente a `git add`.",
+      "Una propuesta para comparar, discutir, revisar y eventualmente integrar cambios entre ramas.",
+      "Una copia de seguridad automática de cualquier archivo.",
+      "Una solicitud para cambiar la contraseña de Git."
+    ],
+    "correcta": "B",
+    "explicacion": "El PR organiza la conversación y revisión antes de integrar; no es un comando Git."
+  },
+  "q6": {
+    "enunciado": "¿Qué ayuda a que una revisión de código sea efectiva?",
+    "tipo": "multiple",
+    "opciones": [
+      "Mantener el cambio enfocado y explicar el problema que resuelve.",
+      "Incluir pasos para probarlo y atender los comentarios.",
+      "Revisar comportamiento, casos límite y pruebas.",
+      "Aprobar sin mirar el diff para acelerar el trabajo."
+    ],
+    "correctas": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explicacion": "Un PR acotado y con contexto facilita evaluar su intención y calidad; aprobar sin revisar elimina el propósito de la revisión."
+  },
+  "q7": {
+    "enunciado": "¿Qué efecto tiene agregar `.env` a `.gitignore`?",
+    "tipo": "unica",
+    "opciones": [
+      "Elimina del historial cualquier secreto que ya se confirmó.",
+      "Evita que archivos coincidentes nuevos aparezcan como candidatos para agregar; no deshace commits previos.",
+      "Encripta automáticamente el archivo.",
+      "Revoca las claves que contiene."
+    ],
+    "correcta": "B",
+    "explicacion": "`.gitignore` no borra el historial ni revoca credenciales. Si una clave se publicó, debe rotarse o revocarse."
+  },
+  "q8": {
+    "enunciado": "Se publicó por accidente una clave de API. ¿Qué se debe hacer?",
+    "tipo": "unica",
+    "opciones": [
+      "Borrar la línea en un commit posterior y no hacer nada más.",
+      "Rotar o revocar la clave y seguir el proceso de limpieza del proveedor.",
+      "Renombrar el repositorio.",
+      "Agregar el archivo a `.gitignore` y asumir que ya no existe."
+    ],
+    "correcta": "B",
+    "explicacion": "La clave puede permanecer accesible en el historial. Hay que invalidarla y tratar el incidente según el servicio."
+  },
+  "q9": {
+    "enunciado": "¿Qué información debería ayudar a encontrar un README de portfolio?",
+    "tipo": "multiple",
+    "opciones": [
+      "Qué hace el proyecto y qué requisitos tiene.",
+      "Cómo instalarlo, ejecutarlo y reproducir un ejemplo.",
+      "El estado y las limitaciones relevantes.",
+      "Claves privadas para que otra persona pueda probarlo."
+    ],
+    "correctas": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explicacion": "Un README útil permite entender y probar el proyecto. Nunca debe contener credenciales privadas."
+  },
+  "q10": {
+    "enunciado": "La actividad del curso está dentro de una carpeta que puede pertenecer a un repositorio mayor. ¿Qué precaución es adecuada antes de ejecutar `git init`?",
+    "tipo": "unica",
+    "opciones": [
+      "Inicializar Git en la raíz del curso para que detecte todos los archivos.",
+      "Trabajar en una copia independiente y comprobar que no se inicializa dentro de otro repositorio.",
+      "Borrar la carpeta `.git` del curso.",
+      "Ejecutar `git init` varias veces hasta que funcione."
+    ],
+    "correcta": "B",
+    "explicacion": "Una copia independiente evita crear un repositorio anidado o modificar accidentalmente el historial del curso."
+  }
+}

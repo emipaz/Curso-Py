@@ -1,0 +1,126 @@
+{
+  "q1": {
+    "enunciado": "¿Qué hace `git add archivo.py` en el ciclo de Git?",
+    "tipo": "unica",
+    "opciones": [
+      "Publica el archivo en GitHub.",
+      "Prepara la versión actual del archivo para el próximo commit.",
+      "Crea una rama nueva.",
+      "Elimina el archivo del directorio de trabajo."
+    ],
+    "correcta": "B",
+    "explicacion": "`git add` actualiza el área de preparación. El commit solo incluirá los cambios preparados."
+  },
+  "q2": {
+    "enunciado": "¿Cuál describe mejor una rama local de Git?",
+    "tipo": "unica",
+    "opciones": [
+      "Una copia completa e independiente del proyecto para cada commit.",
+      "Un puntero con nombre que avanza al confirmar cambios.",
+      "Un servidor remoto obligatorio.",
+      "Una carpeta que se crea dentro de `.gitignore`."
+    ],
+    "correcta": "B",
+    "explicacion": "Una rama es una referencia móvil a un commit. `HEAD` indica normalmente cuál es la rama activa."
+  },
+  "q3": {
+    "enunciado": "¿Qué comando crea `feature/resumen` y cambia a ella?",
+    "tipo": "unica",
+    "opciones": [
+      "`git merge feature/resumen`",
+      "`git switch -c feature/resumen`",
+      "`git push -u feature/resumen`",
+      "`git branch --delete feature/resumen`"
+    ],
+    "correcta": "B",
+    "explicacion": "`git switch -c` crea la rama y cambia a ella; `git branch` por sí solo solo la crea."
+  },
+  "q4": {
+    "enunciado": "¿Qué ocurre en un fast-forward?",
+    "tipo": "unica",
+    "opciones": [
+      "Git combina dos ramas divergentes y siempre crea un commit con dos padres.",
+      "Git avanza el puntero de la rama receptora cuando esta no tiene commits divergentes.",
+      "Git publica la rama en GitHub.",
+      "Git descarta los commits de la rama de origen."
+    ],
+    "correcta": "B",
+    "explicacion": "Si el historial de la rama receptora es ancestro de la rama que se integra, Git puede avanzar el puntero sin crear un commit de merge."
+  },
+  "q5": {
+    "enunciado": "Para integrar `feature/resumen` en `main`, ¿desde qué rama se ejecuta normalmente `git merge feature/resumen`?",
+    "tipo": "unica",
+    "opciones": [
+      "Desde `main`, porque es la rama que recibirá los cambios.",
+      "Desde `feature/resumen`, porque es la rama que aporta los cambios.",
+      "Desde cualquier carpeta, aunque no sea un repositorio.",
+      "Desde una rama remota llamada `origin`."
+    ],
+    "correcta": "A",
+    "explicacion": "Primero se cambia a la rama destino y luego se indica la rama que se va a integrar."
+  },
+  "q6": {
+    "enunciado": "Git marca un conflicto durante un merge. ¿Cuál es el paso adecuado?",
+    "tipo": "multiple",
+    "opciones": [
+      "Revisar `git status` para identificar los archivos en conflicto.",
+      "Editar el archivo y decidir qué contenido debe quedar, quitando los marcadores.",
+      "Preparar la resolución y continuar la fusión.",
+      "Borrar todo el repositorio y volver a clonarlo siempre."
+    ],
+    "correctas": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explicacion": "Git necesita una decisión humana sobre el contenido conflictivo. Después de editar, se prepara el archivo y se completa el merge."
+  },
+  "q7": {
+    "enunciado": "¿Qué conserva `git reset --soft HEAD~1` al mover la rama al commit anterior?",
+    "tipo": "unica",
+    "opciones": [
+      "Descarta permanentemente los cambios del commit.",
+      "Deja los cambios del commit anterior preparados en el índice.",
+      "Crea un nuevo commit inverso.",
+      "Publica la rama en el remoto."
+    ],
+    "correcta": "B",
+    "explicacion": "`--soft` mueve HEAD sin modificar el índice ni el directorio de trabajo; los cambios permanecen preparados."
+  },
+  "q8": {
+    "enunciado": "¿Cuál es generalmente la opción más segura para deshacer un commit que ya compartió el equipo?",
+    "tipo": "unica",
+    "opciones": [
+      "`git reset --hard`",
+      "`git revert <commit>`",
+      "`git clean -fd`",
+      "`git branch -D main`"
+    ],
+    "correcta": "B",
+    "explicacion": "`git revert` crea un nuevo commit que invierte los cambios sin reescribir el historial que otros ya descargaron."
+  },
+  "q9": {
+    "enunciado": "¿Por qué hay que tener cuidado con `git reset --hard`?",
+    "tipo": "unica",
+    "opciones": [
+      "Porque cambia la URL del remoto.",
+      "Porque puede descartar cambios locales y sobrescribir archivos sin seguimiento.",
+      "Porque siempre publica el commit.",
+      "Porque solo funciona con repositorios bare."
+    ],
+    "correcta": "B",
+    "explicacion": "`--hard` sincroniza índice y archivos rastreados con el commit indicado y puede sobrescribir archivos sin seguimiento."
+  },
+  "q10": {
+    "enunciado": "¿Qué diferencia general hay entre `merge` y `rebase`?",
+    "tipo": "unica",
+    "opciones": [
+      "`merge` integra historiales y puede registrar el punto de unión; `rebase` reaplica commits y cambia sus identificadores.",
+      "`merge` solo funciona con GitHub y `rebase` solo sin Internet.",
+      "`rebase` nunca cambia el historial.",
+      "Ambos borran siempre la rama de origen."
+    ],
+    "correcta": "A",
+    "explicacion": "El rebase reescribe los commits reaplicados; no se deben reescribir commits publicados y compartidos sin coordinación."
+  }
+}
