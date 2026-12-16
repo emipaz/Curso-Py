@@ -1,0 +1,74 @@
+{
+  "q1": {
+    "enunciado": "¿Cuál opción distingue correctamente estas herramientas?",
+    "tipo": "unica",
+    "opciones": [
+      "React es una biblioteca de interfaz, Angular un framework amplio y Vue un framework progresivo",
+      "React, Angular y Vue son lenguajes de programación del lado del servidor",
+      "Vue es un gestor de paquetes equivalente a npm",
+      "Angular es un navegador web"
+    ],
+    "correcta": "A",
+    "explicacion": "Aunque suelen agruparse como opciones de front-end, tienen alcances y filosofías diferentes."
+  },
+  "q2": {
+    "enunciado": "¿Qué afirmaciones describen correctamente Node.js y npm?",
+    "tipo": "multiple",
+    "opciones": [
+      "Node.js permite ejecutar JavaScript fuera del navegador",
+      "npm administra paquetes del ecosistema JavaScript y scripts del proyecto",
+      "npm instala paquetes Python en el entorno virtual de forma idéntica a pip",
+      "Las herramientas de front-end pueden usar Node.js aunque la aplicación tenga un back-end Python"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Node.js es un entorno de ejecución; npm pertenece al ecosistema JavaScript. No reemplaza a pip."
+  },
+  "q3": {
+    "enunciado": "¿Qué hace habitualmente `npm install` en un proyecto existente?",
+    "tipo": "unica",
+    "opciones": [
+      "Instala las dependencias declaradas para el proyecto",
+      "Ejecuta siempre la aplicación en producción",
+      "Convierte automáticamente JavaScript en Python",
+      "Crea las rutas de Flask"
+    ],
+    "correcta": "A",
+    "explicacion": "Las dependencias se declaran en package.json y el archivo de lock ayuda a resolver versiones reproducibles."
+  },
+  "q4": {
+    "enunciado": "En un componente Vue, ¿qué responsabilidad tiene la sección `<template>`?",
+    "tipo": "unica",
+    "opciones": [
+      "Describir la estructura de interfaz que se renderiza",
+      "Instalar paquetes globales de Node.js",
+      "Ejecutar consultas SQL en Python",
+      "Definir los encabezados HTTP del servidor"
+    ],
+    "correcta": "A",
+    "explicacion": "La plantilla describe el marcado de la interfaz; el script contiene lógica y el estilo define presentación."
+  },
+  "q5": {
+    "enunciado": "¿Cuál es la diferencia entre una ruta de Vue Router y una ruta de Flask?",
+    "tipo": "unica",
+    "opciones": [
+      "Vue Router selecciona vistas del cliente; Flask recibe rutas de solicitudes en el servidor",
+      "Ambas son necesariamente la misma ruta y se configuran en Python",
+      "Vue Router solo administra dependencias",
+      "Flask solo define colores y estilos"
+    ],
+    "correcta": "A",
+    "explicacion": "La navegación del cliente y el enrutamiento del servidor pueden coordinarse, pero tienen responsabilidades distintas."
+  },
+  "q6": {
+    "enunciado": "¿Qué pasos corresponden al flujo básico de creación y ejecución local de un proyecto Vue moderno?",
+    "tipo": "multiple",
+    "opciones": [
+      "Crear el proyecto con `npm create vue@latest`",
+      "Instalar dependencias con `npm install`",
+      "Ejecutar el servidor de desarrollo con `npm run dev`",
+      "Ignorar cualquier error que aparezca durante la instalación"
+    ],
+    "correctas": ["A", "B", "C"],
+    "explicacion": "Los errores y advertencias deben leerse e investigarse; no conviene ignorarlos automáticamente."
+  }
+}

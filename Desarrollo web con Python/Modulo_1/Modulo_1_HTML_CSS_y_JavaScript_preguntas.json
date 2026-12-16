@@ -1,0 +1,69 @@
+{
+  "q1": {
+    "enunciado": "¿Qué describe HTML principalmente?",
+    "tipo": "unica",
+    "opciones": [
+      "La estructura y el significado del contenido de una página",
+      "Las reglas de negocio del servidor",
+      "El aspecto visual de todos los elementos",
+      "La gestión de paquetes de Python"
+    ],
+    "correcta": "A",
+    "explicacion": "HTML marca el contenido y su estructura; CSS controla la presentación y JavaScript puede añadir comportamiento."
+  },
+  "q2": {
+    "enunciado": "¿Qué elementos pertenecen a una regla CSS?",
+    "tipo": "unica",
+    "opciones": [
+      "Un selector y una o más declaraciones de estilo",
+      "Una función Python y un valor de retorno",
+      "Una solicitud HTTP y una respuesta JSON",
+      "Un evento JavaScript y un callback obligatoriamente"
+    ],
+    "correcta": "A",
+    "explicacion": "El selector identifica los elementos a los que se aplican las declaraciones propiedad-valor."
+  },
+  "q3": {
+    "enunciado": "¿Qué puede hacer JavaScript en una página web?",
+    "tipo": "multiple",
+    "opciones": [
+      "Responder a un clic y actualizar contenido",
+      "Solicitar datos a una API",
+      "Definir por sí solo el significado semántico de todo el documento HTML",
+      "Ejecutar lógica en el navegador"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "JavaScript se ejecuta en el navegador y puede responder a eventos, manipular la interfaz y comunicarse con APIs."
+  },
+  "q4": {
+    "enunciado": "¿Qué propiedad JavaScript es preferible para colocar texto en un elemento cuando no se necesita insertar marcado?",
+    "tipo": "unica",
+    "opciones": ["textContent", "innerHTML", "outerHTML", "styleSheet"],
+    "correcta": "A",
+    "explicacion": "textContent inserta texto sin interpretarlo como HTML, lo que reduce riesgos al mostrar contenido dinámico."
+  },
+  "q5": {
+    "enunciado": "¿Cuál es una descripción útil de la relación entre Python y el front-end?",
+    "tipo": "unica",
+    "opciones": [
+      "Python puede preparar respuestas o datos; el navegador interpreta HTML, CSS y JavaScript",
+      "Python se ejecuta automáticamente en todos los navegadores para dibujar CSS",
+      "HTML solo puede ser generado por JavaScript",
+      "JavaScript reemplaza necesariamente a Python en el servidor"
+    ],
+    "correcta": "A",
+    "explicacion": "En una arquitectura habitual, Python trabaja en el servidor y las tecnologías front-end se ejecutan en el navegador."
+  },
+  "q6": {
+    "enunciado": "¿Qué prácticas ayudan a construir una página más segura y accesible?",
+    "tipo": "multiple",
+    "opciones": [
+      "Usar etiquetas HTML con significado adecuado",
+      "Mostrar texto dinámico con textContent cuando corresponda",
+      "Insertar directamente con innerHTML todo dato recibido de una API",
+      "Asociar etiquetas descriptivas con los campos de un formulario"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "El HTML semántico y los controles bien etiquetados facilitan el uso; evitar interpretar datos no confiables como HTML reduce riesgos."
+  }
+}

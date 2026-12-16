@@ -1,0 +1,74 @@
+{
+  "q1": {
+    "enunciado": "¿Cuál es un buen primer paso al mejorar una interfaz?",
+    "tipo": "unica",
+    "opciones": [
+      "Entender quién la usa, qué tarea intenta completar y qué obstáculos encuentra",
+      "Elegir primero una paleta de colores",
+      "Agregar un framework sin revisar las necesidades",
+      "Ocultar los mensajes de error"
+    ],
+    "correcta": "A",
+    "explicacion": "El diseño centrado en las personas parte de las tareas y necesidades reales."
+  },
+  "q2": {
+    "enunciado": "¿Qué prácticas contribuyen a la accesibilidad?",
+    "tipo": "multiple",
+    "opciones": [
+      "Usar etiquetas asociadas a los campos de formularios",
+      "Ofrecer un foco visible al navegar con teclado",
+      "Transmitir errores únicamente con el color rojo",
+      "Usar texto alternativo apropiado para imágenes informativas"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Las etiquetas, el foco y las alternativas textuales ayudan a distintas formas de interacción; el color no debe ser la única señal."
+  },
+  "q3": {
+    "enunciado": "¿Qué suele significar diseñar mobile-first?",
+    "tipo": "unica",
+    "opciones": [
+      "Comenzar por una experiencia estrecha y ampliarla con mejoras para pantallas mayores",
+      "Crear un sitio distinto para cada teléfono",
+      "Eliminar todas las funciones de escritorio",
+      "Escribir primero JavaScript y luego decidir el contenido"
+    ],
+    "correcta": "A",
+    "explicacion": "Mobile-first prioriza el contenido esencial en pantallas pequeñas y agrega mejoras progresivas."
+  },
+  "q4": {
+    "enunciado": "¿Qué técnica ayuda a evitar que una imagen exceda el ancho de su contenedor?",
+    "tipo": "unica",
+    "opciones": [
+      "Usar max-width: 100% y height: auto",
+      "Asignar siempre un ancho fijo de 1600px",
+      "Ocultar todas las imágenes en móviles",
+      "Agregar más texto alternativo"
+    ],
+    "correcta": "A",
+    "explicacion": "Un ancho máximo relativo mantiene la imagen dentro del contenedor y conserva su proporción con height: auto."
+  },
+  "q5": {
+    "enunciado": "¿Qué criterio conviene usar para elegir un punto de corte de media query?",
+    "tipo": "unica",
+    "opciones": [
+      "El punto donde el contenido necesita cambiar de disposición",
+      "Un valor universal obligatorio para todos los sitios",
+      "El modelo exacto del teléfono del desarrollador",
+      "La cantidad de archivos JavaScript"
+    ],
+    "correcta": "A",
+    "explicacion": "Los puntos de corte deben responder al comportamiento del contenido, no a una lista fija de dispositivos."
+  },
+  "q6": {
+    "enunciado": "¿Qué afirmaciones sobre frameworks y accesibilidad son correctas?",
+    "tipo": "multiple",
+    "opciones": [
+      "Un framework puede ofrecer componentes accesibles",
+      "Usar un framework garantiza automáticamente que la aplicación sea accesible",
+      "Hay que probar navegación con teclado y tecnologías de asistencia",
+      "El HTML semántico sigue siendo importante"
+    ],
+    "correctas": ["A", "C", "D"],
+    "explicacion": "Las herramientas ayudan, pero la accesibilidad depende también del uso correcto y de pruebas reales."
+  }
+}

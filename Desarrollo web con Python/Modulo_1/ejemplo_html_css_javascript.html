@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo de HTML, CSS y JavaScript</title>
+  <style>
+    :root {
+      font-family: system-ui, sans-serif;
+      color: #20251f;
+      background: #f3f5ef;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(1rem, 4vw, 2.5rem);
+    }
+
+    main {
+      max-width: 46rem;
+      margin-inline: auto;
+      padding: clamp(1rem, 4vw, 2rem);
+      background: white;
+      border: 1px solid #d5dbd1;
+      border-radius: 1rem;
+      box-shadow: 0 0.75rem 2rem #20251f12;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    form {
+      display: grid;
+      gap: 0.75rem;
+      margin-block: 1.5rem;
+    }
+
+    label {
+      font-weight: 700;
+    }
+
+    input,
+    button {
+      min-height: 2.75rem;
+      padding: 0.6rem 0.8rem;
+      font: inherit;
+      border-radius: 0.5rem;
+    }
+
+    input {
+      width: 100%;
+      border: 1px solid #6d756c;
+    }
+
+    button {
+      color: white;
+      background: #276247;
+      border: 1px solid #276247;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #174430;
+    }
+
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid #bd5b27;
+      outline-offset: 3px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .secondary {
+      color: #174430;
+      background: #edf5ef;
+    }
+
+    .result {
+      min-height: 3.5rem;
+      padding: 1rem;
+      color: #174430;
+      background: #edf5ef;
+      border-left: 0.3rem solid #276247;
+      border-radius: 0.4rem;
+    }
+
+    .counter {
+      margin: 0;
+      color: #555b53;
+      font-size: 0.9rem;
+    }
+
+    .concepts {
+      display: grid;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .concept {
+      padding: 0.8rem 1rem;
+      background: #f7f8f5;
+      border-radius: 0.5rem;
+    }
+
+    .concept h2 {
+      margin-block: 0 0.25rem;
+      font-size: 1rem;
+    }
+
+    .concept p {
+      margin: 0;
+    }
+
+    @media (min-width: 38rem) {
+      form {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+      }
+
+      form > label {
+        grid-column: 1 / -1;
+      }
+
+      .actions {
+        grid-column: 1 / -1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Un formulario que responde</h1>
+    <p>
+      Escribí un nombre y enviá el formulario. HTML estructura los controles,
+      CSS los presenta y JavaScript actualiza el mensaje sin recargar la página.
+    </p>
+
+    <form id="greeting-form">
+      <label for="name">Tu nombre</label>
+      <input id="name" name="name" autocomplete="given-name" maxlength="40" required>
+      <p class="counter" id="character-count" aria-live="polite">0 de 40 caracteres</p>
+      <div class="actions">
+        <button type="submit">Saludar</button>
+        <button class="secondary" type="reset">Limpiar</button>
+      </div>
+    </form>
+
+    <p class="result" id="result" aria-live="polite">Tu saludo aparecerá acá.</p>
+
+    <section class="concepts" aria-label="Qué hace cada tecnología">
+      <article class="concept">
+        <h2>HTML · estructura</h2>
+        <p>Formulario, etiqueta, campo y botones semánticos.</p>
+      </article>
+      <article class="concept">
+        <h2>CSS · presentación</h2>
+        <p>Espaciado, colores, foco visible y adaptación a pantallas estrechas.</p>
+      </article>
+      <article class="concept">
+        <h2>JavaScript · comportamiento</h2>
+        <p>Escucha el envío y actualiza el texto usando <code>textContent</code>.</p>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const form = document.querySelector("#greeting-form");
+    const nameInput = document.querySelector("#name");
+    const result = document.querySelector("#result");
+    const characterCount = document.querySelector("#character-count");
+
+    nameInput.addEventListener("input", () => {
+      characterCount.textContent = `${nameInput.value.length} de 40 caracteres`;
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = nameInput.value.trim();
+
+      if (!name) {
+        result.textContent = "Escribí tu nombre para continuar.";
+        nameInput.focus();
+        return;
+      }
+
+      result.textContent = `¡Hola, ${name}! El navegador actualizó esta página con JavaScript.`;
+    });
+
+    form.addEventListener("reset", () => {
+      result.textContent = "Tu saludo aparecerá acá.";
+      characterCount.textContent = "0 de 40 caracteres";
+    });
+  </script>
+</body>
+</html>

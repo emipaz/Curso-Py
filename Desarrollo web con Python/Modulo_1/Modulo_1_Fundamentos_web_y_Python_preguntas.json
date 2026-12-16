@@ -1,0 +1,69 @@
+{
+  "q1": {
+    "enunciado": "¿Cuál describe mejor la diferencia entre Internet y la Web?",
+    "tipo": "unica",
+    "opciones": [
+      "Internet conecta redes y dispositivos; la Web es un servicio que permite acceder a recursos mediante navegadores",
+      "Internet es un navegador y la Web es el servidor que lo ejecuta",
+      "Son dos nombres para el lenguaje HTML",
+      "La Web solo funciona dentro de redes privadas"
+    ],
+    "correcta": "A",
+    "explicacion": "La Web utiliza la infraestructura de Internet, pero Internet también soporta otros servicios."
+  },
+  "q2": {
+    "enunciado": "El navegador envía una solicitud HTTP a una aplicación Python y recibe JSON. ¿Qué componente normalmente procesa la solicitud?",
+    "tipo": "unica",
+    "opciones": [
+      "El back-end que se ejecuta en el servidor",
+      "La hoja de estilos CSS",
+      "El sistema operativo del navegador",
+      "El archivo package-lock.json"
+    ],
+    "correcta": "A",
+    "explicacion": "La aplicación del servidor procesa la solicitud y puede responder con JSON; luego el cliente utiliza esos datos."
+  },
+  "q3": {
+    "enunciado": "¿Qué afirmaciones sobre front-end/back-end y cliente/servidor son correctas?",
+    "tipo": "multiple",
+    "opciones": [
+      "Front-end/back-end describen responsabilidades o capas",
+      "Cliente/servidor describen roles en una comunicación",
+      "Los dos pares de términos significan exactamente lo mismo en todos los contextos",
+      "El navegador suele actuar como cliente"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Los conceptos se relacionan, pero clasifican aspectos distintos: responsabilidades y roles de comunicación."
+  },
+  "q4": {
+    "enunciado": "¿Cuál es un uso habitual de Python en una aplicación web?",
+    "tipo": "unica",
+    "opciones": [
+      "Aplicar la lógica del servidor y producir respuestas para el navegador",
+      "Reemplazar HTML, CSS y JavaScript en cualquier página",
+      "Renderizar CSS directamente dentro del navegador",
+      "Convertir automáticamente toda URL en una base de datos"
+    ],
+    "correcta": "A",
+    "explicacion": "Python suele usarse en el back-end; el navegador sigue interpretando tecnologías front-end como HTML, CSS y JavaScript."
+  },
+  "q5": {
+    "enunciado": "¿Qué formato es común para intercambiar datos entre una API Python y un front-end?",
+    "tipo": "unica",
+    "opciones": ["JSON", "Un archivo .py ejecutado por el navegador", "Una regla CSS", "Un widget de Jupyter"],
+    "correcta": "A",
+    "explicacion": "JSON representa datos estructurados y puede ser generado en Python y leído en JavaScript."
+  },
+  "q6": {
+    "enunciado": "Una aplicación valida un pedido, consulta el inventario y devuelve el total. ¿Qué tareas suelen pertenecer al servidor?",
+    "tipo": "multiple",
+    "opciones": [
+      "Validar reglas del pedido",
+      "Consultar datos persistentes de inventario",
+      "Elegir el color de un botón al pasar el mouse",
+      "Calcular o confirmar el total confiable"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Las reglas y datos confiables deben procesarse en el servidor; los estilos visuales corresponden al front-end."
+  }
+}
