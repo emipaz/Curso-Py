@@ -1,0 +1,122 @@
+{
+  "q1": {
+    "enunciado": "Un equipo necesita un sitio de contenidos con modelos de datos relacionados y una interfaz administrativa integrada. ¿Qué framework conviene evaluar primero?",
+    "tipo": "unica",
+    "opciones": [
+      "Django, por sus convenciones y herramientas integradas para aplicaciones web",
+      "Flask, porque siempre incluye una administración automática",
+      "FastAPI, porque está pensado principalmente para renderizar sitios con plantillas",
+      "Ninguno: los frameworks no intervienen en el servidor"
+    ],
+    "correcta": "A",
+    "explicacion": "Django puede ser una buena primera opción cuando su ORM, administración y estructura integrada coinciden con los requisitos. La elección final también depende del equipo y del producto."
+  },
+  "q2": {
+    "enunciado": "¿Qué responsabilidades describe correctamente el patrón MVT de Django?",
+    "tipo": "multiple",
+    "opciones": [
+      "El modelo representa datos y su persistencia",
+      "La vista coordina el procesamiento de una solicitud",
+      "La plantilla define cómo se presenta el contenido",
+      "La plantilla debe ejecutar consultas SQL y decidir permisos"
+    ],
+    "correctas": ["A", "B", "C"],
+    "explicacion": "MVT separa datos, lógica de solicitud y presentación. Las consultas y las decisiones de autorización no deberían trasladarse a la plantilla."
+  },
+  "q3": {
+    "enunciado": "¿Para qué sirve crear un entorno virtual antes de instalar Flask?",
+    "tipo": "unica",
+    "opciones": [
+      "Aislar las dependencias del proyecto de otros proyectos y del Python global",
+      "Publicar automáticamente la aplicación en Internet",
+      "Reemplazar las pruebas automatizadas",
+      "Hacer que Flask incluya una base de datos sin configuración"
+    ],
+    "correcta": "A",
+    "explicacion": "El entorno virtual permite gestionar dependencias del proyecto de forma aislada y reproducible."
+  },
+  "q4": {
+    "enunciado": "En Flask, ¿qué afirmaciones describen correctamente esta ruta: `@app.get(\"/recetas/<int:receta_id>\")`?",
+    "tipo": "multiple",
+    "opciones": [
+      "Acepta solicitudes GET para ese patrón de URL",
+      "Entrega el segmento numérico como argumento `receta_id` a la vista",
+      "Crea automáticamente un registro en la base de datos",
+      "El convertidor `int` limita el parámetro de ruta a un entero"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "El decorador registra una ruta GET y el convertidor convierte/restringe el segmento. La persistencia requiere lógica adicional."
+  },
+  "q5": {
+    "enunciado": "Una aplicación recibe datos de un formulario HTML tradicional. ¿Qué lugar de Flask se consulta normalmente para leer sus campos enviados por POST?",
+    "tipo": "unica",
+    "opciones": [
+      "`request.form`",
+      "`request.args`",
+      "`app.config`",
+      "`render_template`"
+    ],
+    "correcta": "A",
+    "explicacion": "`request.form` expone campos enviados como formulario; `request.args` contiene parámetros de consulta de la URL. Un cuerpo JSON se lee con `request.get_json()`."
+  },
+  "q6": {
+    "enunciado": "¿Qué prácticas son apropiadas al crear páginas con Jinja?",
+    "tipo": "multiple",
+    "opciones": [
+      "Usar variables de plantilla para mostrar datos que la vista entrega",
+      "Reutilizar encabezados y pies con una plantilla base",
+      "Mantener consultas y reglas complejas de negocio dentro del HTML",
+      "Usar bucles y condiciones de plantilla para presentar colecciones y estados"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Jinja admite variables, herencia, bucles y condiciones. La lógica de negocio y el acceso a datos se mantienen en el código de la aplicación."
+  },
+  "q7": {
+    "enunciado": "Una vista necesita consultar un proveedor externo. ¿Qué prácticas ayudan a que la integración sea más segura y confiable?",
+    "tipo": "multiple",
+    "opciones": [
+      "Leer el secreto desde la configuración del entorno y no guardarlo en el notebook ni en Git",
+      "Definir un tiempo máximo de espera para la petición",
+      "Suponer que toda respuesta HTTP contiene datos válidos",
+      "Comprobar el estado de la respuesta y manejar errores de red o del proveedor"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Los secretos se protegen y la llamada externa necesita límites y manejo explícito de fallos. El proveedor puede fallar o devolver un estado no exitoso."
+  },
+  "q8": {
+    "enunciado": "¿Qué decisiones forman parte de un enfoque responsable para optimizar una aplicación web?",
+    "tipo": "multiple",
+    "opciones": [
+      "Medir y perfilar antes de elegir qué optimizar",
+      "Agregar caché con una política de expiración o invalidación adecuada",
+      "Crear índices en todas las columnas sin revisar consultas ni costo de escritura",
+      "Usar operaciones asíncronas cuando la biblioteca de E/S también sea asíncrona"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Primero se identifican cuellos de botella. Caché e índices tienen costos y condiciones; `async` no vuelve no bloqueante una biblioteca síncrona."
+  },
+  "q9": {
+    "enunciado": "¿Qué ventaja aporta separar rutas en Blueprints y crear la aplicación Flask con una fábrica?",
+    "tipo": "multiple",
+    "opciones": [
+      "Permite agrupar rutas relacionadas y registrar módulos de forma explícita",
+      "Facilita crear configuraciones distintas para pruebas y ejecución",
+      "Garantiza por sí solo que la aplicación sea segura y rápida",
+      "Permite probar rutas con un cliente sin iniciar un servidor externo"
+    ],
+    "correctas": ["A", "B", "D"],
+    "explicacion": "Blueprints, fábricas y el cliente de prueba favorecen modularidad y pruebas; no reemplazan el diseño de seguridad ni la medición del rendimiento."
+  },
+  "q10": {
+    "enunciado": "¿Qué afirmación sobre FastAPI es correcta?",
+    "tipo": "unica",
+    "opciones": [
+      "Los modelos tipados pueden describir y validar datos, y contribuir a la documentación OpenAPI",
+      "`async def` vuelve asíncrona cualquier función bloqueante llamada dentro",
+      "La documentación automática reemplaza la autorización de usuarios",
+      "Un esquema de salida guarda los datos en una base de datos"
+    ],
+    "correcta": "A",
+    "explicacion": "FastAPI utiliza tipos y modelos para contratos, validación y documentación. `async` requiere operaciones compatibles y la persistencia/autorización son responsabilidades adicionales."
+  }
+}
